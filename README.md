@@ -2,6 +2,10 @@
 
 # Laravel Go Keywords Everywhere
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-keywords-everywhere?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-keywords-everywhere/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-keywords-everywhere/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-keywords-everywhere/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-keywords-everywhere?style=flat-square)](LICENSE.md)
+
 [Keywords Everywhere](https://api.keywordseverywhere.com/docs) API v1 client for [Laravel for Go](https://go.laravel.com): keyword data, related and "people also search for" keywords, domain and URL keywords, traffic and backlinks, credits.
 
 Go port of [jeffersongoncalves/laravel-keywords-everywhere](https://github.com/jeffersongoncalves/laravel-keywords-everywhere).
